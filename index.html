@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Recipe Manager, Meal Planner and Dinner Party Planner &mdash; La Tavola</title>
+<title>La Tavola: Recipe Manager and Cooking App for iPhone and iPad</title>
 <!--
   APP STORE — shared values (plain HTML, no templating, so these are written by hand)
     Apple ID:      6774995992
@@ -13,12 +13,12 @@
   change it here and in both of those.
 -->
 <meta name="apple-itunes-app" content="app-id=6774995992">
-<meta name="description" content="Save and organize recipes, plan weekly meals, and build one shopping list. Use La Tavola for family dinners and dinner parties on iPhone and iPad.">
+<meta name="description" content="Keep all your recipes in one place, import them from cookbooks, websites or Paprika, cook one step at a time, and ask questions out loud while you cook.">
 <link rel="canonical" href="https://sailormansoftware.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="La Tavola">
-<meta property="og:title" content="La Tavola — recipe manager, meal planner and dinner party planner">
-<meta property="og:description" content="Save recipes, plan the week, and build one shopping list. Plan dinner parties and remember what you served with the same app.">
+<meta property="og:title" content="La Tavola: recipe manager and cooking app">
+<meta property="og:description" content="All your recipes in one place, and help while you cook them. For iPhone and iPad.">
 <meta property="og:url" content="https://sailormansoftware.com/">
 <meta property="og:image" content="https://sailormansoftware.com/images/share-card.jpg">
 <meta property="og:image:width" content="1200">
@@ -44,8 +44,8 @@
       "@type": "MobileApplication",
       "@id": "https://sailormansoftware.com/#app",
       "name": "La Tavola",
-      "alternateName": "La Tavola dinner party planner",
-      "description": "Save and organize recipes, plan weekly meals, scale servings, and combine meals into one shopping list. Plan dinner parties with menus, guest preferences, RSVPs, and a history of what each guest was served.",
+      "alternateName": "La Tavola: Recipe Manager",
+      "description": "Keep recipes from cookbooks, websites, handwritten cards and Paprika in one place, cook them one step at a time with timers, ask questions out loud while you cook, and combine the meals you plan into one shopping list. It also helps plan dinner parties: guests, menus, and a history of what each guest was served.",
       "url": "https://sailormansoftware.com/",
       "downloadUrl": "https://apps.apple.com/app/id6774995992",
       "installUrl": "https://apps.apple.com/app/id6774995992",
@@ -53,18 +53,18 @@
       "applicationSubCategory": "Food & Drink",
       "operatingSystem": "iOS 15.0 or later, iPadOS 15.0 or later",
       "featureList": [
-        "Recipe collection with import from a photo of a cookbook page, a website, or pasted text",
-        "Dinner party planning with courses and menu",
-        "Guest list with food preferences, ingredient-dislike notices while choosing recipes, and RSVPs",
-        "Group conversations with guests in Apple Messages, chosen by RSVP status",
-        "History of what each guest was served, and of the dinner parties each recipe was served at",
-        "Editable recipes: ingredients, quantities, steps, notes, times and source",
-        "Recipe scaling to the number of guests",
-        "One shopping list for the whole meal",
-        "Wine pairing suggestions",
-        "Calendar reminders",
+        "Recipe collection with search by name, source or notes",
+        "Recipe import from a photo of a cookbook page or handwritten card, a website, pasted text, or Paprika",
+        "Cook mode: one step at a time in large type, with the ingredients each step uses",
+        "Several cooking timers at once, started from the times in a step",
+        "Ask questions about the recipe while cooking, by voice or typing, with answers read aloud",
+        "Recipe scaling for a household or for guests",
+        "One shopping list for one dinner or a whole week, grouped by store section",
+        "Share a recipe as a PDF, as text or as a La Tavola file, and export the whole collection",
         "iPhone and iPad sync through iCloud",
-        "Full-screen cook view"
+        "Dinner party planning with menus, guests, food preferences and RSVPs",
+        "History of what each guest was served",
+        "Wine pairing suggestions"
       ],
       "image": "https://sailormansoftware.com/images/share-card.jpg",
       "offers": [
@@ -78,22 +78,24 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "Is there an app that remembers what I served each guest?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Yes. That is why La Tavola was made. Every dinner party you give is kept with its guests and its menu, so when you invite the same friends again you can see what they were served last time."}},
-        {"@type": "Question", "name": "How do I keep track of my guests' dietary restrictions?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Record each guest&rsquo;s food preferences and dislikes. Choose guests before recipes, and La Tavola flags ingredients that conflict with those recorded preferences as you build the menu. It does not verify food safety or manage allergies."}},
-        {"@type": "Question", "name": "Can I message all my guests at once?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Yes. From a dinner party, La Tavola starts a new group conversation in Apple Messages with everyone invited, or only the guests who are attending, said maybe, declined or haven't replied. You write the message, and guests reply in Messages without needing the app."}},
         {"@type": "Question", "name": "Can it turn a cookbook page into a recipe?",
          "acceptedAnswer": {"@type": "Answer", "text": "Yes. Photograph the page, even a recipe that runs over several pages, and La Tavola reads it into a recipe you can edit. It can also import a recipe from a website or from pasted text."}},
-        {"@type": "Question", "name": "Does it scale recipes for the number of guests?",
-         "acceptedAnswer": {"@type": "Answer", "text": "Yes. Recipes scale to the number of guests who have accepted, and the shopping list uses the scaled quantities."}},
-        {"@type": "Question", "name": "How much does La Tavola cost?",
-         "acceptedAnswer": {"@type": "Answer", "text": "It is free to download, and it starts with a free trial. After that, a subscription is $9.99 a year in the US. One subscription covers your iPhone and your iPad. There is no monthly plan."}},
+        {"@type": "Question", "name": "Can I bring my recipes over from Paprika?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes. Export them from Paprika and open the file in La Tavola: one recipe or your whole collection, photos included. It's free, with no subscription needed."}},
+        {"@type": "Question", "name": "Can I ask questions while I'm cooking?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes. In cook mode, tap the microphone and ask out loud, or type. La Tavola answers about the recipe you're cooking and reads the answer to you. The microphone is on only while you ask."}},
+        {"@type": "Question", "name": "Does it scale recipes?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes. A meal at home is scaled to your household, and a dinner party to the guests who have accepted. The shopping list uses the scaled quantities."}},
+        {"@type": "Question", "name": "What is free, and how much does La Tavola cost?",
+         "acceptedAnswer": {"@type": "Answer", "text": "It is free to download. Typing in recipes, importing from Paprika, cook mode and shopping lists are free. The AI features need the free trial or a subscription: importing from photos, websites and text, Ask, scaling for guests, and wine suggestions. The subscription is $9.99 a year in the US, and one subscription covers your iPhone and your iPad. There is no monthly plan."}},
         {"@type": "Question", "name": "Which devices does it run on?",
          "acceptedAnswer": {"@type": "Answer", "text": "iPhone and iPad, with iOS or iPadOS 15 or later. There is no Android version."}},
         {"@type": "Question", "name": "Where are my recipes and guest lists kept?",
-         "acceptedAnswer": {"@type": "Answer", "text": "On your own devices, and in your own iCloud account if you sync an iPhone and an iPad. They are not stored on our servers. Guest names, contact details and dietary preferences are never sent to us or to the AI."}},
+         "acceptedAnswer": {"@type": "Answer", "text": "On your own devices, and in your own iCloud account if you sync an iPhone and an iPad. They are not stored on our servers. When you use an AI feature, only what it needs is sent, such as the recipe you're asking about. Guest names, contact details and dietary preferences are never sent to us or to the AI."}},
+        {"@type": "Question", "name": "Can it help me plan a dinner party?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes. Invite guests from your contacts, build the menu from your own recipes, and keep track of who's coming. La Tavola reminds you when a dish doesn't suit a guest's food preferences, and starts a group conversation in Apple Messages when you want to write to everyone. It does not verify food safety or manage allergies."}},
+        {"@type": "Question", "name": "Does it remember what I served each guest?",
+         "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every dinner party you give is kept with its guests and its menu, so when you invite the same friends again you can see what they were served last time."}},
         {"@type": "Question", "name": "Is it for caterers or event planners?",
          "acceptedAnswer": {"@type": "Answer", "text": "No. La Tavola is made for people who cook for friends and family at home."}}
       ]
@@ -407,7 +409,7 @@
   <div class="entry-shade"></div>
   <div class="entry-content">
     <h1 class="entry-title">La Tavola</h1>
-    <p class="entry-tagline">Plan family meals and dinner parties.</p>
+    <p class="entry-tagline">Keep your recipes. Cook them with ease.</p>
     <a class="entry-button" href="#discover">Discover La Tavola <span aria-hidden="true">&rarr;</span></a>
   </div>
 </section>
@@ -416,128 +418,124 @@
   <section class="info">
     <div>
       <div class="eyebrow">La Tavola &middot; for iPhone and iPad</div>
-      <h2 class="intro-title">Your recipes, weekly meal plan, and shopping list <em>in one app.</em></h2>
-      <p class="lede">Save recipes from websites, cookbooks, and handwritten cards. Plan a week of meals from your own collection, adjust servings for whoever&rsquo;s at the table, and turn the whole plan into one shopping list.</p>
-      <p class="lede"><strong>Hosting friends?</strong> Use those same recipes to plan your dinner party. Keep track of guests, RSVPs, and food preferences, then look back at what you served the last time they came.</p>
+      <h2 class="intro-title">All your recipes in one place, <em>and help while you cook them.</em></h2>
+      <p class="lede">Your recipes are everywhere: cookbooks, websites, screenshots, a card in your mother&rsquo;s handwriting. La Tavola puts them in one book you can search, then walks you through cooking them, one step at a time. Stuck on a step? Ask out loud, and it answers.</p>
+      <p class="lede">It turns the meals you plan into one shopping list. And when you have people over, it helps with that too.</p>
       <div class="divider"></div>
       <!-- ===== APP STORE: LIVE ===== -->
       <a class="store-badge" href="https://apps.apple.com/app/id6774995992"><img src="/images/download-on-the-app-store.svg" width="120" height="40" alt="Download La Tavola on the App Store"></a>
       <!-- ===== END LIVE ===== -->
 
-      <p class="note">Free to download, with a free trial. Then $9.99 a year, one subscription for your iPhone and iPad. Needs iOS or iPadOS 15 or later.</p>
+      <p class="note">Free to download. The AI features start with a free trial, then $9.99 a year, one subscription for your iPhone and iPad. Needs iOS or iPadOS 15 or later.</p>
       <p class="note"><a class="helplink" href="/support.html">Need help? Visit Support &rarr;</a></p>
 
-      <nav class="guides" aria-label="Hosting guides">
-        <span class="label">Hosting guides</span>
+      <nav class="guides" aria-label="Guides">
+        <span class="label">Guides</span>
+        <a href="/organize-recipes-shopping-lists.html">Organizing recipes and shopping lists</a>
         <a href="/dinner-party-checklist.html">Dinner party planning checklist</a>
         <a href="/remember-what-you-served.html">How to remember what you served your guests</a>
-        <a href="/organize-recipes-shopping-lists.html">Organizing recipes and shopping lists</a>
       </nav>
     </div>
   </section>
   <section class="showcase showcase-summary" aria-label="La Tavola at a glance">
     <div class="summary-card">
-      <span class="summary-kicker">Made for people who love to host</span>
-      <p>Save your recipes.<br><em>Plan the week.</em><br>Host with the same app.</p>
+      <span class="summary-kicker">Made for home cooks</span>
+      <p>Save your recipes.<br><em>Cook step by step.</em><br>Shop from one list.</p>
     </div>
   </section>
 </div>
 
 <section class="pillars" aria-labelledby="pillars-title">
-  <h2 id="pillars-title">From weeknight meals to <em>dinner with friends.</em></h2>
+  <h2 id="pillars-title">From the cookbook shelf <em>to the stove.</em></h2>
   <div class="pillar-grid">
     <div class="pillar">
       <div class="num">01</div>
-      <h3>Plan the whole evening in one place</h3>
-      <p>Start with the people you&rsquo;re inviting, then build your menu. As you add recipes, La Tavola flags ingredients that conflict with guests&rsquo; recorded food preferences, so you can reconsider a dish before planning the rest.</p>
+      <h3>Bring in your recipes</h3>
+      <p>Build your collection without hours of typing. Photograph a page and La Tavola types it up for you, even when a recipe runs over several pages.</p>
       <ul>
-        <li>Recipes scale to the number of guests who accept</li>
-        <li>One shopping list for every course</li>
-        <li>Wine pairing for the menu you planned</li>
-        <li>On your calendar, with reminders</li>
+        <li>Cookbooks, magazines and handwritten cards</li>
+        <li>Websites, and text from an email or a message</li>
+        <li>Your whole Paprika collection, photos included</li>
+        <li>Or type one in yourself</li>
       </ul>
     </div>
     <div class="pillar">
       <div class="num">02</div>
-      <h3>Remember every table you&rsquo;ve set</h3>
-      <p>Every dinner party is kept with its guests and its menu. Before you invite the same friends again, you can see what they were served last time, so nobody gets the same roast twice.</p>
+      <h3>Cook one step at a time</h3>
+      <p>Cook mode shows each step in large type, with the ingredients it uses and how much of each. The screen stays on while you cook.</p>
       <ul>
-        <li>Each guest&rsquo;s history of what they were served</li>
-        <li>Each recipe shows the dinner parties it was served at</li>
-        <li>Notes on what everyone enjoyed</li>
+        <li>Tap a time in a step to start a timer</li>
+        <li>Run several timers at once</li>
+        <li>Tick off ingredients as you go</li>
       </ul>
     </div>
     <div class="pillar">
       <div class="num">03</div>
-      <h3>Recipes that are yours to change</h3>
-      <p>Once a recipe is in La Tavola, it&rsquo;s yours. Photograph a cookbook page or import from a website, then make it read the way you cook it.</p>
+      <h3>Ask while you cook</h3>
+      <p>Not sure what a step means? Out of buttermilk? Tap the microphone and ask out loud, or type your question. La Tavola answers about the recipe you&rsquo;re cooking and reads the answer to you.</p>
       <ul>
-        <li>Edit ingredients, quantities and every step</li>
-        <li>Add your own notes, prep and cook times</li>
-        <li>Keep the source: cookbook, page, website or family</li>
-        <li>Cook from the screen in large type, or share it with a friend</li>
+        <li>What an instruction means</li>
+        <li>What to use instead</li>
+        <li>How to tell when it&rsquo;s done</li>
       </ul>
     </div>
-  </div>
-</section>
-
-<section class="messages" aria-labelledby="messages-title">
-  <div class="messages-inner">
-    <div class="eyebrow">Group conversations in Apple Messages</div>
-    <h2 id="messages-title">Keep the whole table <em>in the conversation.</em></h2>
-    <p>From any dinner party, tap Message and La Tavola starts a new group conversation in Apple Messages with the guests you choose: everyone you invited, or only those attending, those who said maybe, those who declined, or those who haven&rsquo;t replied yet.</p>
-    <p>Talk over the menu, sort out who is bringing what, and change plans together. You write the message yourself; La Tavola only addresses it. Your guests reply in Messages as they always do, and they don&rsquo;t need La Tavola.</p>
   </div>
 </section>
 
 <section class="gallery">
   <h2>A look <em>inside.</em></h2>
   <div class="shots">
-    <figure class="shot"><div class="phone"><div class="screen"><img src="/images/screen-home-2026-11.webp" width="540" height="1174" loading="lazy" alt="La Tavola home screen with quick actions to add a recipe, plan a dinner party, add a guest and build a shopping list"></div></div><figcaption>Home &mdash; everything one tap away</figcaption></figure>
-    <figure class="shot"><div class="phone"><div class="screen"><img src="/images/screen-add-recipe-2026-11.webp" width="540" height="1174" loading="lazy" alt="Add a Recipe screen offering photograph a recipe, import from a website, paste text, or enter manually"></div></div><figcaption>Photograph a recipe, import it, paste it, or type it in</figcaption></figure>
-    <figure class="shot"><div class="phone"><div class="screen"><img src="/images/screen-add-guests-2026-11.webp" width="540" height="1174" loading="lazy" alt="Add Guests screen with choose from contacts and enter manually buttons"></div></div><figcaption>Pick guests from your contacts, or enter them by hand</figcaption></figure>
+    <figure class="shot"><div class="phone"><div class="screen"><img src="/images/screen-recipes-2026-12.jpg" width="540" height="1173" loading="lazy" alt="The Recipes screen: a searchable list of saved recipes"></div></div><figcaption>All your recipes, easy to search</figcaption></figure>
+    <figure class="shot"><div class="phone"><div class="screen"><img src="/images/screen-cook-mode-2026-12.jpg" width="540" height="1173" loading="lazy" alt="Cook mode: one step in large type, with the ingredients that step uses and a running timer"></div></div><figcaption>One step at a time, with its ingredients</figcaption></figure>
+    <figure class="shot"><div class="phone"><div class="screen"><img src="/images/screen-shopping-2026-12.jpg" width="540" height="1173" loading="lazy" alt="A shopping list for several meals, with amounts to buy"></div></div><figcaption>One shopping list for the week</figcaption></figure>
   </div>
 </section>
 
 <section class="features">
-  <h2>Tools for everyday cooking <em>and entertaining.</em></h2>
+  <h2>And around <em>the cooking.</em></h2>
   <div class="grid">
-    <div class="feat"><h3>Your recipe collection</h3><p>Save the dishes you cook. Photograph a cookbook page, import from a website, paste the text, or type it in. Share recipes with friends as a file.</p></div>
-    <div class="feat"><h3>Plan the whole dinner party</h3><p>Choose your guests first, then add recipes. La Tavola flags recorded ingredient dislikes as you build the menu, and scales quantities to the number of guests.</p></div>
-    <div class="feat"><h3>Know your guests</h3><p>Record each guest&rsquo;s food preferences and dislikes, track replies, and see what you served them before. La Tavola is not an allergy or medical dietary safety tool.</p></div>
-    <div class="feat"><h3>Wine pairing</h3><p>Get pairing suggestions for the menu you&rsquo;ve planned, and keep notes on what everyone actually enjoyed.</p></div>
-    <div class="feat"><h3>One shopping list</h3><p>Every ingredient for the evening, scaled to the number of guests who have accepted. Or choose a date range and combine the meals in it into one list, so you make a single trip to the store.</p></div>
+    <div class="feat"><h3>Recipes that are yours to change</h3><p>Search by name, by source or by a word in your notes. Edit the ingredients, the quantities and every step, and add notes of your own.</p></div>
+    <div class="feat"><h3>Cook for two or twenty</h3><p>Plan a meal at home and it&rsquo;s scaled to your household. For guests, the AI scales each recipe the way an experienced cook would. Twice the people doesn&rsquo;t mean twice the salt.</p></div>
+    <div class="feat"><h3>One shopping list</h3><p>Plan one dinner or the whole week and get a single list. Ingredients used in more than one recipe are added together and grouped by store section.</p></div>
+    <div class="feat"><h3>Share and keep your recipes</h3><p>Send a recipe as a PDF, as text, or as a file that friends with La Tavola can add to their own collection. Export your whole collection whenever you like.</p></div>
+    <div class="feat"><h3>iPhone and iPad together</h3><p>Your recipes stay the same on both, through your own iCloud account. Choose dinner on the iPad, shop with the iPhone.</p></div>
+    <div class="feat"><h3>Private, and works offline</h3><p>Your recipes live on your device, so you can cook from them with no signal. No tracking, and nothing about you or your recipes goes to any marketing company.</p></div>
+  </div>
+</section>
+
+<section class="features" aria-labelledby="hosting-title">
+  <h2 id="hosting-title">Having <em>people over?</em></h2>
+  <div class="grid">
+    <div class="feat"><h3>Build the menu from your own recipes</h3><p>Invite guests from your contacts, choose the dishes, and keep track of who&rsquo;s coming. The shopping list is scaled to the people who accept.</p></div>
+    <div class="feat"><h3>Know your guests</h3><p>Note what each guest doesn&rsquo;t eat, and La Tavola reminds you when a dish doesn&rsquo;t suit them. It is not an allergy or medical dietary safety tool.</p></div>
+    <div class="feat"><h3>Remember what you served</h3><p>Every dinner party is kept with its guests and its menu, so nobody gets the same roast twice.</p></div>
+    <div class="feat"><h3>Message everyone at once</h3><p>Start a group conversation in Apple Messages with everyone you invited, or only those who haven&rsquo;t replied. You write the message, and your guests don&rsquo;t need La Tavola.</p></div>
+    <div class="feat"><h3>Wine for the menu</h3><p>Get suggestions for the dishes you&rsquo;ve planned, and keep notes on what everyone enjoyed.</p></div>
     <div class="feat"><h3>On your calendar</h3><p>Dinner parties can be added to your iPhone calendar, with reminders so nothing gets left to the last day.</p></div>
-    <div class="feat"><h3>iPhone and iPad together</h3><p>Your recipes, guests and dinner parties stay the same on both devices, through your own iCloud account. Plan on the iPad, shop with the iPhone.</p></div>
-    <div class="feat"><h3>Cook from the screen</h3><p>Cook view shows a recipe full screen in large type. Tick off each step as you go, and the screen stays awake while you cook.</p></div>
   </div>
 </section>
 
 <section class="faq">
   <h2>Questions</h2>
   <div class="qa">
-    <h3>Is there an app that remembers what I served each guest?</h3>
-    <p>Yes. That is why La Tavola was made. Every dinner party you give is kept with its guests and its menu, so when you invite the same friends again you can see what they were served last time.</p>
-  </div>
-  <div class="qa">
-    <h3>How do I keep track of my guests&rsquo; dietary restrictions?</h3>
-    <p>Record each guest&rsquo;s food preferences and dislikes. Choose guests before recipes, and La Tavola flags ingredients that conflict with those recorded preferences as you build the menu. It does not verify food safety or manage allergies.</p>
-  </div>
-  <div class="qa">
-    <h3>Can I message all my guests at once?</h3>
-    <p>Yes. From a dinner party, La Tavola starts a new group conversation in Apple Messages with everyone invited, or only the guests who are attending, said maybe, declined or haven&rsquo;t replied. You write the message, and guests reply in Messages without needing the app.</p>
-  </div>
-  <div class="qa">
     <h3>Can it turn a cookbook page into a recipe?</h3>
     <p>Yes. Photograph the page, even a recipe that runs over several pages, and La Tavola reads it into a recipe you can edit. It can also import a recipe from a website or from pasted text.</p>
   </div>
   <div class="qa">
-    <h3>Does it scale recipes for the number of guests?</h3>
-    <p>Yes. Recipes scale to the number of guests who have accepted, and the shopping list uses the scaled quantities.</p>
+    <h3>Can I bring my recipes over from Paprika?</h3>
+    <p>Yes. Export them from Paprika and open the file in La Tavola: one recipe or your whole collection, photos included. It&rsquo;s free, with no subscription needed.</p>
   </div>
   <div class="qa">
-    <h3>How much does La Tavola cost?</h3>
-    <p>It is free to download, and it starts with a free trial. After that, a subscription is $9.99 a year in the US. One subscription covers your iPhone and your iPad. There is no monthly plan.</p>
+    <h3>Can I ask questions while I&rsquo;m cooking?</h3>
+    <p>Yes. In cook mode, tap the microphone and ask out loud, or type. La Tavola answers about the recipe you&rsquo;re cooking and reads the answer to you. The microphone is on only while you ask.</p>
+  </div>
+  <div class="qa">
+    <h3>Does it scale recipes?</h3>
+    <p>Yes. A meal at home is scaled to your household, and a dinner party to the guests who have accepted. The shopping list uses the scaled quantities.</p>
+  </div>
+  <div class="qa">
+    <h3>What is free, and how much does La Tavola cost?</h3>
+    <p>It is free to download. Typing in recipes, importing from Paprika, cook mode and shopping lists are free. The AI features need the free trial or a subscription: importing from photos, websites and text, Ask, scaling for guests, and wine suggestions. The subscription is $9.99 a year in the US, and one subscription covers your iPhone and your iPad. There is no monthly plan.</p>
   </div>
   <div class="qa">
     <h3>Which devices does it run on?</h3>
@@ -545,7 +543,15 @@
   </div>
   <div class="qa">
     <h3>Where are my recipes and guest lists kept?</h3>
-    <p>On your own devices, and in your own iCloud account if you sync an iPhone and an iPad. They are not stored on our servers. Guest names, contact details and dietary preferences are never sent to us or to the AI.</p>
+    <p>On your own devices, and in your own iCloud account if you sync an iPhone and an iPad. They are not stored on our servers. When you use an AI feature, only what it needs is sent, such as the recipe you&rsquo;re asking about. Guest names, contact details and dietary preferences are never sent to us or to the AI.</p>
+  </div>
+  <div class="qa">
+    <h3>Can it help me plan a dinner party?</h3>
+    <p>Yes. Invite guests from your contacts, build the menu from your own recipes, and keep track of who&rsquo;s coming. La Tavola reminds you when a dish doesn&rsquo;t suit a guest&rsquo;s food preferences, and starts a group conversation in Apple Messages when you want to write to everyone. It does not verify food safety or manage allergies.</p>
+  </div>
+  <div class="qa">
+    <h3>Does it remember what I served each guest?</h3>
+    <p>Yes. Every dinner party you give is kept with its guests and its menu, so when you invite the same friends again you can see what they were served last time.</p>
   </div>
   <div class="qa">
     <h3>Is it for caterers or event planners?</h3>
@@ -556,13 +562,13 @@
 <section class="about">
   <div class="divider" style="margin-top:0"></div>
   <h2>About the maker</h2>
-  <p><strong>SailormanSoftware LLC</strong> is a Florida-based software company founded by Eric Neikrug in Sarasota. We build tools that make it easier to plan, host, and enjoy time spent together. La Tavola is our first product.</p>
+  <p><strong>SailormanSoftware LLC</strong> is a Florida-based software company founded by Eric Neikrug in Sarasota. We build tools that make it easier to cook, and to enjoy the people you cook for. La Tavola is our first product.</p>
   <p><a class="morelink" href="/the-story.html">How an 86-year-old programmer built La Tavola &rarr;</a></p>
 </section>
 
 <div class="site-footer"><footer>
   <span>&copy; 2026 SailormanSoftware LLC</span>
-  <span class="legal"><a href="/dinner-party-checklist.html">Dinner party checklist</a><a href="/remember-what-you-served.html">Remember what you served</a><a href="/organize-recipes-shopping-lists.html">Recipes and shopping lists</a><a href="/the-story.html">The story</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a></span>
+  <span class="legal"><a href="/organize-recipes-shopping-lists.html">Recipes and shopping lists</a><a href="/dinner-party-checklist.html">Dinner party checklist</a><a href="/remember-what-you-served.html">Remember what you served</a><a href="/the-story.html">The story</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Use</a></span>
   <a href="mailto:eric@sailormansoftware.com">eric@sailormansoftware.com</a>
 </footer></div>
 <script data-goatcounter="https://latavola.goatcounter.com/count" async src="/gc.js"></script>
