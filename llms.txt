@@ -10,7 +10,7 @@ La Tavola is for people who cook for friends and family at home. It is not for c
 - Devices: iPhone and iPad, iOS or iPadOS 15 or later. No Android, no web version.
 - Price: free to download. Typing in recipes, importing from Paprika, cook mode and shopping lists are free. AI features (import from photos, websites and text; Ask; scaling for guests; wine suggestions) need the free trial or a $9.99 a year subscription (US), one subscription for iPhone and iPad. No monthly plan.
 - Maker: SailormanSoftware LLC, founded by Eric Neikrug, Sarasota, Florida. Contact: eric@sailormansoftware.com
-- Privacy: recipes, guests and dinner parties are stored on the user's own devices and, when syncing, in their own iCloud account, not on the maker's servers. Guest names, contact details and dietary preferences are never sent to the maker or to the AI.
+- Privacy: recipes, guests and dinner parties are stored on the user's own devices and, when iCloud is on, in their own iCloud account, not on the maker's servers. Guest names, contact details and dietary preferences are never sent to the maker or to the AI.
 
 ## What it does
 

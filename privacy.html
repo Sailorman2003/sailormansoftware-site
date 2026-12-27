@@ -172,18 +172,18 @@
     <p>If you choose <strong>Hide My Email</strong>, we only ever receive Apple's private relay address. We never receive your Apple password.</p>
 
     <h2>What is sent when you use an AI feature</h2>
-    <p>AI features send a request to our server, which forwards it to Anthropic's Claude API and returns the answer. Nothing is sent unless you trigger one of these actions, and this is the whole list of what goes:</p>
+    <p>AI features send a request to our server, which forwards it to Anthropic's Claude API and returns the answer. Apart from scaling, nothing is sent unless you trigger one of these actions, and this is the whole list of what goes:</p>
     <ul>
       <li><strong>Import a recipe from a photograph</strong> — the photographs you selected.</li>
       <li><strong>Import from a link</strong> — your device opens the page, and the text of that page is sent.</li>
       <li><strong>Import from pasted text</strong> — that text.</li>
       <li><strong>Import from a PDF</strong> — the text in the PDF you chose or, if it is a scan, pictures of its pages.</li>
-      <li><strong>Wine pairing</strong> — the names of the appetiser and main dishes, the meal type, the season, and whether you've asked to favour red or white.</li>
-      <li><strong>Shopping list questions</strong> — the items on that list, the dinner party's name and date, the meal type, the number of confirmed guests, and your question.</li>
+      <li><strong>Wine pairing</strong> — the names of the appetiser and main dishes, the meal type, the season, and whether to favour red or white. The app may choose red or white from your guests' preferences; no guest is identified.</li>
+      <li><strong>Shopping list questions</strong> — the items on that list and which of them you already have, the dinner party's name and date, the meal type, the number of confirmed guests, your question, and the earlier questions and answers from the same conversation.</li>
       <li><strong>Ask, in cook mode</strong> &mdash; the recipe you are cooking (its name, ingredients and steps), which step you are on, your question, and the earlier questions and answers from the same visit to cook mode. If you ask out loud, your speech is turned into text on your device. The recording is never sent.</li>
-      <li><strong>Scaling a recipe</strong> — the ingredient list.</li>
+      <li><strong>Scaling a recipe</strong> — the recipe's name, its ingredient list and the numbers of servings. This can happen automatically when a dinner party's guest count changes or you open it.</li>
     </ul>
-    <p><strong>What is never sent:</strong> guest names, guest contact details, dietary preferences, wine preferences, RSVP status, your notes, your ratings, or your party history. These stay on your devices and in your own iCloud, and our server never receives them. The shopping assistant is explicitly built without access to guest information.</p>
+    <p><strong>What is never sent:</strong> guest names, guest contact details, dietary preferences, any guest's own wine preference, RSVP status, your notes, your ratings, or your party history. These stay on your devices and in your own iCloud, and our server never receives them. The shopping assistant is explicitly built without access to guest information.</p>
     <p>Anthropic processes the request in order to produce the result. Our server passes the request and the answer along and does not store either. It does record that a request happened — which account, which feature, when, how large it was and what it cost, or that it was refused because a limit was reached — because that is how subscription allowances are counted and costs are followed. If a request fails, we keep the start of the error message Anthropic returns, up to 500 characters, to find out what went wrong. Occasionally such a message quotes a small part of the request.</p>
 
     <h2>Subscriptions and payment</h2>
