@@ -151,39 +151,43 @@
 
   <header>
     <h1>Privacy Policy</h1>
-    <p class="sub">La Tavola &middot; Last updated 19 December 2026</p>
+    <p class="sub">La Tavola &middot; Last updated 27 December 2026</p>
   </header>
 
   <main>
 
-    <p class="lede">La Tavola keeps your recipes, your guests and your dinner parties on your iPhone. There is no analytics, no advertising, and no tracking. The only things that leave your phone are what's needed to sign you in, keep your subscription working, and answer the AI requests you specifically ask for.</p>
+    <p class="lede">La Tavola keeps your recipes, your guests and your dinner parties on your own devices and, when iCloud is on, in your own iCloud account. There is no analytics, no advertising, and no tracking. The only things that reach us or the companies we work with are what's needed to sign you in, keep your subscription working, and answer the AI requests you specifically ask for.</p>
 
-    <h2>What stays on your iPhone</h2>
-    <p>Your recipes, recipe photographs, dinner parties, menus, shopping lists, notes, wine ratings, and everything you record about a guest — their name, contact details, dietary preferences and wine preferences — are stored in a database on your device. We cannot see any of it.</p>
-    <p>This data is included in your iPhone's own backups if you have those switched on, under Apple's encryption and Apple's terms. Deleting the app deletes it from the device.</p>
+    <h2>What stays on your devices and in your iCloud</h2>
+    <p>Your recipes, recipe photographs, dinner parties, menus, shopping lists, notes, wine ratings, and everything you record about a guest — their name, contact details, dietary preferences and wine preferences — are stored in a database on your device.</p>
+    <p>When iCloud is on for La Tavola, the app also keeps a copy in your private iCloud account, so your iPhone, iPad and Mac can share the same recipes and a new or reinstalled device can get them back. This happens automatically. The copy is held by Apple under Apple's terms. It does not pass through our server, and we have no access to it.</p>
+    <p>This data is also included in your device's own backups if you have those switched on, under Apple's encryption and Apple's terms.</p>
+    <p>Deleting the app deletes the data from that device. It does not delete the iCloud copy. To delete that, use <strong>Settings → iCloud</strong> in La Tavola and choose "Stop syncing and remove the iCloud copy".</p>
 
     <h2>Information about your guests</h2>
-    <p>What you record about a guest is personal information about someone who isn't using the app. You decide what to enter and you're responsible for having a reasonable basis to keep it. Removing a guest from a dinner party removes that connection; deleting the app removes everything held on the device.</p>
+    <p>What you record about a guest is personal information about someone who isn't using the app. You decide what to enter and you're responsible for having a reasonable basis to keep it. Removing a guest from a dinner party removes that connection; deleting the app removes everything held on that device, and removing the iCloud copy, as described above, removes what is held in iCloud.</p>
 
     <h2>When you sign in</h2>
-    <p>La Tavola uses Sign in with Apple. Apple sends us a signed identity token that identifies your account to our server, and — <strong>only on the very first sign-in with a given Apple ID</strong> — your name and email address. We store those so the account exists and so we can reach you about it.</p>
+    <p>La Tavola uses Sign in with Apple. Apple gives us a signed identity token that identifies your account to our server and, <strong>the first time you sign in</strong>, your name and email address. We store the account identifier and the email address, so the account exists and so we can reach you about it. We do not store your name.</p>
     <p>If you choose <strong>Hide My Email</strong>, we only ever receive Apple's private relay address. We never receive your Apple password.</p>
 
     <h2>What is sent when you use an AI feature</h2>
     <p>AI features send a request to our server, which forwards it to Anthropic's Claude API and returns the answer. Nothing is sent unless you trigger one of these actions, and this is the whole list of what goes:</p>
     <ul>
       <li><strong>Import a recipe from a photograph</strong> — the photographs you selected.</li>
-      <li><strong>Import from a link or pasted text</strong> — that link or text.</li>
+      <li><strong>Import from a link</strong> — your device opens the page, and the text of that page is sent.</li>
+      <li><strong>Import from pasted text</strong> — that text.</li>
+      <li><strong>Import from a PDF</strong> — the text in the PDF you chose or, if it is a scan, pictures of its pages.</li>
       <li><strong>Wine pairing</strong> — the names of the appetiser and main dishes, the meal type, the season, and whether you've asked to favour red or white.</li>
       <li><strong>Shopping list questions</strong> — the items on that list, the dinner party's name and date, the meal type, the number of confirmed guests, and your question.</li>
       <li><strong>Ask, in cook mode</strong> &mdash; the recipe you are cooking (its name, ingredients and steps), which step you are on, your question, and the earlier questions and answers from the same visit to cook mode. If you ask out loud, your speech is turned into text on your device. The recording is never sent.</li>
       <li><strong>Scaling a recipe</strong> — the ingredient list.</li>
     </ul>
-    <p><strong>What is never sent:</strong> guest names, guest contact details, dietary preferences, wine preferences, RSVP status, your notes, your ratings, or your party history. These stay on the device and our server never receives them. The shopping assistant is explicitly built without access to guest information.</p>
-    <p>Anthropic processes the request in order to produce the result. Our server records that a request happened — which account, which feature, and when — because that is how subscription allowances are counted.</p>
+    <p><strong>What is never sent:</strong> guest names, guest contact details, dietary preferences, wine preferences, RSVP status, your notes, your ratings, or your party history. These stay on your devices and in your own iCloud, and our server never receives them. The shopping assistant is explicitly built without access to guest information.</p>
+    <p>Anthropic processes the request in order to produce the result. Our server passes the request and the answer along and does not store either. It does record that a request happened — which account, which feature, when, how large it was and what it cost, or that it was refused because a limit was reached — because that is how subscription allowances are counted and costs are followed. If a request fails, we keep the start of the error message Anthropic returns, up to 500 characters, to find out what went wrong. Occasionally such a message quotes a small part of the request.</p>
 
     <h2>Subscriptions and payment</h2>
-    <p>Payment is handled entirely by Apple. <strong>We never see your card, your billing address, or your Apple Account credentials.</strong> We use RevenueCat to keep track of whether a subscription is active; it receives an identifier for your account and the purchase record Apple issues, and nothing about your recipes or guests.</p>
+    <p>Payment is handled entirely by Apple. <strong>We never see your card, your billing address, or your Apple Account credentials.</strong> We use RevenueCat to keep track of whether a subscription is active; it receives an identifier for your account and the purchase record Apple issues, and nothing about your recipes or guests. Our server keeps the subscription's status and dates and the purchase notices RevenueCat sends us.</p>
 
     <h2>Permissions the app asks for</h2>
     <ul>
@@ -200,8 +204,12 @@
     <h2>Where your information is handled</h2>
     <p>Our server runs in the United States, and Anthropic and RevenueCat process requests there too. If you use the app from outside the United States, this means your information is handled there.</p>
 
+    <h2>How long we keep it</h2>
+    <p>We keep your account record, your subscription history and the record of your AI requests for as long as you have an account. What happens when you delete it is described next.</p>
+
     <h2>Deleting your account</h2>
-    <p>In the app, go to <strong>Settings → Delete Account</strong>. This deletes your account and its records from our server and revokes the app's Apple sign-in token. Deleting the app from your iPhone removes everything held on the device.</p>
+    <p>In the app, go to <strong>Settings → Delete Account</strong>. This closes your account, removes your email address and your Apple identifier from it, clears any stored error messages, and asks Apple to revoke the app's sign-in token. The history of AI requests and purchases is kept for our accounts, no longer connected to your email address or Apple identifier. We also keep a separate record that an account with your Apple identifier was deleted, and when, as evidence of the deletion and so that a new account does not receive a second free trial.</p>
+    <p>Deleting the app removes everything held on that device. Neither one deletes the copy in your iCloud: remove that first, in La Tavola's <strong>Settings → iCloud</strong>.</p>
     <p>If you have an active subscription, cancel it separately in <strong>Settings → your name → Subscriptions</strong> on your iPhone. Deleting your account does not cancel Apple billing.</p>
 
     <h2>Children</h2>
